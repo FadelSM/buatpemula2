@@ -1,7 +1,9 @@
 nama = 'Fadel' #tipe data string
-nama2 = 'Khonsa'
+usia = 16
+tinggi_badan = 166
 
 menyapa = 'halo semua nama gw '
-ngasihtau = ' dan temen level 2 gw yaitu '
 
-print(menyapa + nama + ngasihtau + nama2)
+print(menyapa + nama)
+print('usia saya: ' + str(usia))
+print('tinggi badan saya: ' + str(tinggi_badan))
